@@ -12,13 +12,13 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.SpringSecurity.demo.dto.CreateAdminRequest;
+import com.SpringSecurity.demo.dto.CreateVendorRequest;
+import com.SpringSecurity.demo.dto.UpdateVendorRequest;
 import com.SpringSecurity.demo.entity.Customer;
 import com.SpringSecurity.demo.entity.Product;
 import com.SpringSecurity.demo.entity.Vendor;
 import com.SpringSecurity.demo.service.AdminService;
-import com.SpringSecurity.demo.service.CreateAdminRequest;
-import com.SpringSecurity.demo.service.CreateVendorRequest;
-import com.SpringSecurity.demo.service.UpdateVendorRequest;
 
 import java.util.List;
 

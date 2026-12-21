@@ -4,6 +4,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import com.SpringSecurity.demo.dto.ProductRequest;
 import com.SpringSecurity.demo.entity.Product;
 import com.SpringSecurity.demo.entity.Vendor;
 import com.SpringSecurity.demo.repository.ProductRepo;

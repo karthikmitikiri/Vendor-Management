@@ -1,4 +1,4 @@
-package com.SpringSecurity.demo.service;
+package com.SpringSecurity.demo.dto;
 
 import lombok.Data;
 

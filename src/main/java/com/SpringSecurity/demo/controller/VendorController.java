@@ -4,7 +4,7 @@ import lombok.RequiredArgsConstructor;
 
 import org.springframework.web.bind.annotation.*;
 
-import com.SpringSecurity.demo.service.ProductRequest;
+import com.SpringSecurity.demo.dto.ProductRequest;
 import com.SpringSecurity.demo.service.ProductResponse;
 import com.SpringSecurity.demo.service.VendorService;
 

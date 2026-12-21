@@ -2,9 +2,9 @@ package com.SpringSecurity.demo.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 
-import com.SpringSecurity.demo.service.CustomerRegistrationRequest;
+import com.SpringSecurity.demo.dto.CustomerRegistrationRequest;
+import com.SpringSecurity.demo.dto.LoginRequest;
 import com.SpringSecurity.demo.service.CustomerService;
-import com.SpringSecurity.demo.service.LoginRequest;
 import com.SpringSecurity.demo.service.LoginService;
 
 import org.springframework.web.bind.annotation.RequestMapping;

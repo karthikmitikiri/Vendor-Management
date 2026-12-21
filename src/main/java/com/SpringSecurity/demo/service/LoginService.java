@@ -6,6 +6,8 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Service;
 
+import com.SpringSecurity.demo.dto.LoginRequest;
+
 
 @Service
 public class LoginService {

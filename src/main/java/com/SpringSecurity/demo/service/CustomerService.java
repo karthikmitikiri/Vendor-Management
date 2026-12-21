@@ -3,6 +3,7 @@ package com.SpringSecurity.demo.service;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import com.SpringSecurity.demo.dto.CustomerRegistrationRequest;
 import com.SpringSecurity.demo.entity.Customer;
 import com.SpringSecurity.demo.entity.UserRole;
 import com.SpringSecurity.demo.entity.Users;

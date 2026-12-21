@@ -4,6 +4,9 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import com.SpringSecurity.demo.dto.CreateAdminRequest;
+import com.SpringSecurity.demo.dto.CreateVendorRequest;
+import com.SpringSecurity.demo.dto.UpdateVendorRequest;
 import com.SpringSecurity.demo.entity.Customer;
 import com.SpringSecurity.demo.entity.Product;
 import com.SpringSecurity.demo.entity.UserRole;
@@ -28,6 +31,7 @@ public class AdminService {
     private final CustomerRepo customerRepo;
     private final ProductRepo productRepo;
     private final PasswordEncoder passwordEncoder;
+    private final MailSenderService mailSender;
     
     // CREATE ADMIN
 
@@ -51,6 +55,8 @@ public class AdminService {
         admin.setEnabled(true);
 
         userRepo.save(admin);
+        mailSender.registerMail(admin);
+        
 
         return "Admin created successfully";
     }
@@ -86,6 +92,7 @@ public class AdminService {
         vendor.setAddress(request.getAddress());
 
         vendorRepo.save(vendor);
+        mailSender.registerMail(savedUser);
 
         return "Vendor created successfully";
     }
